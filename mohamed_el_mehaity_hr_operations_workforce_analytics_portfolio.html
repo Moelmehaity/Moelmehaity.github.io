@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed El-Mehaity | HR Operations, Workforce Analytics & Automation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              800: '#1E3A8A',
+              900: '#1B365D',
+              950: '#0F1E36',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-blue-100 selection:text-navy-900">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#overview" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-lg bg-navy-900 text-white font-bold text-sm flex items-center justify-center shadow-sm group-hover:bg-blue-600 transition-colors">
+          ME
+        </div>
+        <div>
+          <span class="font-bold text-slate-900 tracking-tight block leading-none">Mohamed El-Mehaity</span>
+          <span class="text-[11px] font-medium text-slate-500">Workforce Analytics & HR Ops</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#overview" class="hover:text-navy-900 transition-colors">Overview</a>
+        <a href="#impact" class="hover:text-navy-900 transition-colors">Key Impact</a>
+        <a href="#projects" class="hover:text-navy-900 transition-colors">Systems & Live Demos</a>
+        <a href="#experience" class="hover:text-navy-900 transition-colors">Experience</a>
+        <a href="#skills" class="hover:text-navy-900 transition-colors">Capabilities</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-navy-900 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition-all">
+          Contact / Hire Me
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="overview" class="relative overflow-hidden bg-white border-b border-slate-200">
+    <div class="absolute inset-0 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:20px_20px] opacity-40 pointer-events-none"></div>
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          Open to HR Operations, People Analytics & Process Automation Roles
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+          Mohamed El-Mehaity
+        </h1>
+        <p class="mt-3 text-lg sm:text-2xl font-semibold text-navy-900">
+          HR Operations, Workforce Analytics & Process Automation Specialist
+        </p>
+
+        <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">
+          Bridging high-volume HR &amp; workforce operations (<span class="font-semibold text-slate-900">1,800+ outsourced personnel</span>) with full-stack internal web applications, automated financial audit engines, and executive BI dashboards managing <span class="font-semibold text-slate-900">EGP 225M+</span> in annual vendor spend.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3.5">
+          <a href="#projects" class="px-6 py-3 rounded-xl bg-navy-900 hover:bg-blue-700 text-white font-semibold text-sm shadow-md shadow-navy-900/10 transition-all flex items-center gap-2">
+            <span>Explore Interactive Demos</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+          <button onclick="copyEmail()" class="px-6 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm border border-slate-200 transition-all flex items-center gap-2">
+            <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+            <span>Copy Email Address</span>
+          </button>
+        </div>
+
+        <!-- Quick Metadata Strip -->
+        <div class="mt-10 pt-6 border-t border-slate-200/80 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
+          <span class="flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-navy-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            10th of Ramadan, Egypt
+          </span>
+          <span class="flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-navy-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            +20 121 065 2655
+          </span>
+          <span class="flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-navy-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            moelmhaity2@gmail.com
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Impact Metrics Bar -->
+  <section id="impact" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+        <div class="text-xs font-bold uppercase tracking-wider text-blue-600">Workforce Scale</div>
+        <div class="mt-2 text-3xl font-extrabold text-slate-900">1,800+</div>
+        <p class="mt-1 text-sm text-slate-600">Outsourced employees supported across multi-shift fulfillment operations.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+        <div class="text-xs font-bold uppercase tracking-wider text-emerald-600">Financial Governance</div>
+        <div class="mt-2 text-3xl font-extrabold text-slate-900">EGP 225.6M+</div>
+        <p class="mt-1 text-sm text-slate-600">Annual vendor payable &amp; 644 invoices tracked in live BI reconciliation hub.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+        <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">Automation Efficiency</div>
+        <div class="mt-2 text-3xl font-extrabold text-slate-900">~99% Faster</div>
+        <p class="mt-1 text-sm text-slate-600">16-vendor payroll splitting reduced from 2+ days to under 4 minutes.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+        <div class="text-xs font-bold uppercase tracking-wider text-amber-600">Peak Recruitment</div>
+        <div class="mt-2 text-3xl font-extrabold text-slate-900">300+ / Day</div>
+        <p class="mt-1 text-sm text-slate-600">Single-day peak hiring, induction, system entry &amp; biometric enrollment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects & Interactive Sandboxes -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Enterprise Internal Systems</span>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">Featured BI Dashboards &amp; Automation Tools</h2>
+        <p class="mt-2 text-slate-600 max-w-2xl">
+          Custom-built web applications and automated workflows engineered from scratch to replace manual spreadsheets, enforce audit compliance, and support executive decision-making.
+        </p>
+      </div>
+      <span class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 bg-white px-3 py-1.5 rounded-lg border border-slate-200 self-start md:self-auto">
+        <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        Interactive demos use 100% anonymized sample data
+      </span>
+    </div>
+
+    <div class="space-y-8">
+      <!-- Project 1 -->
+      <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden hover:border-blue-300 transition-colors">
+        <div class="p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-navy-900 text-white text-xs font-semibold">Full-Stack Web App</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-xs font-medium">Google Apps Script</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">HTML5 / CSS3 / ES6+ JS</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-medium">12-Point Audit Engine</span>
+            </div>
+            <span class="text-xs font-semibold text-slate-500">Monthly &amp; Full-Year YTD Architecture</span>
+          </div>
+
+          <h3 class="text-xl sm:text-2xl font-bold text-slate-900">
+            Payroll Intelligence &amp; Automated Audit Web Application
+          </h3>
+          <p class="mt-2 text-slate-600 text-sm sm:text-base leading-relaxed">
+            An executive payroll analytics and compliance platform processing <strong class="text-slate-900">2,150+ employee records</strong> and <strong class="text-slate-900">EGP 17.7M+</strong> in monthly outsourced payroll costs, alongside a full-year YTD employee ledger module.
+          </p>
+
+          <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4 pt-6 border-t border-slate-100">
+            <div class="bg-slate-50 rounded-xl p-4">
+              <div class="text-xs font-bold text-slate-900 uppercase tracking-wide mb-1">Business Challenge</div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Complex multi-vendor payroll sheets lacked executive visibility, required heavy manual reconciliation, and carried risks of short-tenure overpayments or unlinked Jira deductions.
+              </p>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4">
+              <div class="text-xs font-bold text-slate-900 uppercase tracking-wide mb-1">Technical Architecture</div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Modular backend (<code class="text-navy-900 font-semibold">Code.gs</code>) &amp; interactive SPA frontend calculating independent Gross vs. Net rates, short-tenure deduction policies, individual employee profile ledgers, and 12 automated validation checks (<code class="text-navy-900 font-semibold">C1–C12</code>).
+              </p>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4">
+              <div class="text-xs font-bold text-slate-900 uppercase tracking-wide mb-1">Executive Impact</div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Adopted by Admin Ops and Senior Management for instant cost breakdowns across entities, automated executive insights, and zero-defect payroll sign-off.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap items-center justify-between gap-4 pt-4">
+            <div class="flex items-center gap-4 text-xs font-medium text-slate-500">
+              <span>• Server Tie-Out Verification</span>
+              <span>• Vendor vs. Employee SLP Split</span>
+              <span>• CSV Export &amp; Profile Drawer</span>
+            </div>
+            <button onclick="openModal('payrollModal')" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition-all flex items-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span>Launch Interactive Demo</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden hover:border-blue-300 transition-colors">
+        <div class="p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-navy-900 text-white text-xs font-semibold">Live Bi-Directional Hub</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-xs font-medium">AP &amp; Treasury Analytics</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Google Apps Script + Sheets</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-medium">0 Overdue SLA</span>
+            </div>
+            <span class="text-xs font-semibold text-slate-500">EGP 225.6M+ Portfolio Tracked</span>
+          </div>
+
+          <h3 class="text-xl sm:text-2xl font-bold text-slate-900">
+            Fulfillment &amp; Logistics Payments Executive Intelligence Hub
+          </h3>
+          <p class="mt-2 text-slate-600 text-sm sm:text-base leading-relaxed">
+            A real-time Accounts Payable &amp; vendor settlement control center tracking <strong class="text-slate-900">644 invoices</strong> across <strong class="text-slate-900">47 suppliers</strong>, reconciling <strong class="text-slate-900">EGP 225.6M+</strong> in net payables with live bi-directional voucher entry.
+          </p>
+
+          <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4 pt-6 border-t border-slate-100">
+            <div class="bg-slate-50 rounded-xl p-4">
+              <div class="text-xs font-bold text-slate-900 uppercase tracking-wide mb-1">Business Challenge</div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                High-volume vendor invoicing across Manpower, Packaging, and Transportation created approval bottlenecks, tax calculation complexity (14% VAT, 1%/3% WHT), and credit note tracking gaps.
+              </p>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4">
+              <div class="text-xs font-bold text-slate-900 uppercase tracking-wide mb-1">Technical Architecture</div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Bi-directional web interface connected to master ledger sheets, automating PR aging metrics (10.7 days avg), departmental spend concentration, and automated treasury commentary.
+              </p>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4">
+              <div class="text-xs font-bold text-slate-900 uppercase tracking-wide mb-1">Executive Impact</div>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Achieved <strong class="text-slate-800">86.6% reconciliation rate</strong> with <strong class="text-slate-800">zero overdue payments</strong>, pinpointed 75 pending PR approvals, and tracked <strong class="text-slate-800">EGP 1.2M+</strong> in recovered credit notes.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap items-center justify-between gap-4 pt-4">
+            <div class="flex items-center gap-4 text-xs font-medium text-slate-500">
+              <span>• 3-Way Match Tracking</span>
+              <span>• VAT &amp; WHT Tax Engine</span>
+              <span>• Vendor Exposure Analytics</span>
+            </div>
+            <button onclick="openModal('paymentsModal')" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition-all flex items-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span>Launch Interactive Demo</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden hover:border-blue-300 transition-colors">
+        <div class="p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-navy-900 text-white text-xs font-semibold">Workflow Automation</span>
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-xs font-medium">Google Apps Script</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-medium">~99% Time Reduction</span>
+            </div>
+            <span class="text-xs font-semibold text-slate-500">16 Manpower Agencies Automated</span>
+          </div>
+
+          <h3 class="text-xl sm:text-2xl font-bold text-slate-900">
+            Automated Multi-Vendor Payroll Splitting &amp; Statement Generator
+          </h3>
+          <p class="mt-2 text-slate-600 text-sm sm:text-base leading-relaxed">
+            An automated data-splitting pipeline engineered in Google Apps Script that transforms consolidated monthly payroll masters into 16 individual, audit-formatted vendor statements in <strong class="text-slate-900">under 4 minutes</strong>.
+          </p>
+
+          <div class="mt-6 flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-100">
+            <div class="text-xs sm:text-sm text-slate-600">
+              <span class="font-semibold text-slate-900">Before:</span> 2+ full working days of manual filtering, copy-pasting, and formula rebuilding.
+              <span class="mx-2 text-slate-300">|</span>
+              <span class="font-semibold text-emerald-700">After:</span> 3–4 minutes one-click execution with standardized formulas.
+            </div>
+            <button onclick="openModal('automationModal')" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition-all flex items-center gap-2">
+              <span>Inspect Workflow Benchmark</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Career Timeline & Education -->
+  <section id="experience" class="bg-white border-y border-slate-200 py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Career Progression</span>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">Professional Experience &amp; Education</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+        <!-- Experience Column (2/3) -->
+        <div class="lg:col-span-2 space-y-8">
+          <div class="relative pl-6 border-l-2 border-navy-900">
+            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-navy-900 border-4 border-white"></div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="text-lg font-bold text-slate-900">Admin &amp; HR Operations Specialist</h3>
+              <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-800 text-xs font-semibold">Jan 2024 – Present</span>
+            </div>
+            <div class="text-sm font-semibold text-slate-600 mt-0.5">Noon — Egypt</div>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600 list-disc pl-4 leading-relaxed">
+              <li>Engineered full-stack internal BI applications (<strong class="text-slate-800">Payroll Intelligence</strong> &amp; <strong class="text-slate-800">Payments Hub</strong>) used by Admin Ops and Senior Management to govern EGP 17.7M+ monthly payroll and EGP 225.6M+ in vendor payables.</li>
+              <li>Automated payroll splitting across 16 manpower vendors via Google Apps Script, reducing closing cycle time from 2+ working days to under 4 minutes.</li>
+              <li>Directed end-to-end HR operations, HikCentral timekeeping reconciliation, and shift administration for <strong class="text-slate-800">1,800+ outsourced personnel</strong>.</li>
+              <li>Executed peak recruitment drives with manpower vendors, onboarding <strong class="text-slate-800">300+ new hires in a single day</strong> through streamlined induction and biometric registration.</li>
+              <li>Enforced PDA device accountability via automated daily escalations and payroll-hold controls, alongside structured exit interviews and JIRA-based 3-way AP invoice matching.</li>
+            </ul>
+          </div>
+
+          <div class="relative pl-6 border-l-2 border-slate-300">
+            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-slate-400 border-4 border-white"></div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="text-lg font-bold text-slate-900">Operations Associate (Outbound &amp; Dark Store)</h3>
+              <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">Oct 2021 – Jun 2022 | Aug 2023 – Dec 2023</span>
+            </div>
+            <div class="text-sm font-semibold text-slate-600 mt-0.5">Noon — Egypt</div>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600 list-disc pl-4 leading-relaxed">
+              <li>Executed high-speed order fulfillment, inventory picking, packing, and outbound dispatch within fast-paced Dark Store and fulfillment environments under strict SLA targets.</li>
+              <li>Built frontline operational insight into shift dynamics and warehouse workflows that directly shaped subsequent workforce analytics and HR process improvements.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education & Recognition Column (1/3) -->
+        <div class="space-y-6">
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200">
+            <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mb-3">Education</div>
+            <h3 class="text-base font-bold text-slate-900">Bachelor of Commerce</h3>
+            <p class="text-sm font-medium text-slate-700 mt-0.5">Business Administration</p>
+            <p class="text-sm text-slate-500 mt-1">Zagazig University</p>
+            <div class="mt-3 inline-block px-2.5 py-1 rounded-md bg-white border border-slate-200 text-xs font-semibold text-slate-700">
+              Graduated: 2026
+            </div>
+          </div>
+
+          <div class="bg-navy-950 text-white rounded-2xl p-6">
+            <div class="text-xs font-bold uppercase tracking-wider text-blue-300 mb-2">Core Value Proposition</div>
+            <p class="text-sm text-slate-200 leading-relaxed">
+              "I don't just administer HR and vendor processes—I architect automated web systems that eliminate manual bottlenecks, catch financial discrepancies before payout, and turn raw operational sheets into executive clarity."
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Competencies & Tech Stack -->
+  <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div class="mb-12">
+      <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Cross-Functional Arsenal</span>
+      <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">Core Competencies &amp; Technical Stack</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center font-bold mb-4">
+          01
+        </div>
+        <h3 class="text-lg font-bold text-slate-900">HR &amp; Workforce Operations</h3>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">High-Volume Onboarding</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">HikCentral Timekeeping</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Payroll Reconciliation</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Offboarding &amp; Exit Interviews</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">PDA Asset Control</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Shift &amp; Workforce Planning</span>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center font-bold mb-4">
+          02
+        </div>
+        <h3 class="text-lg font-bold text-slate-900">BI &amp; Process Automation</h3>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-800 text-xs font-semibold">Google Apps Script</span>
+          <span class="px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-800 text-xs font-semibold">JavaScript (ES6+)</span>
+          <span class="px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-800 text-xs font-semibold">HTML5 &amp; CSS3</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Google Sheets (ARRAYFORMULA)</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Automated Data Audits</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Power BI (Foundational)</span>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center font-bold mb-4">
+          03
+        </div>
+        <h3 class="text-lg font-bold text-slate-900">Financial &amp; Vendor Control</h3>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">3-Way Invoice Matching</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">JIRA Service PO Tracking</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Vendor SLA Governance</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Credit Note Recovery</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">VAT &amp; WHT Reconciliation</span>
+          <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Penalty &amp; Deduction Audits</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="bg-navy-950 text-white py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-12 border-b border-slate-800">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold">Let's Discuss How I Can Add Value</h2>
+          <p class="mt-2 text-slate-400 max-w-xl text-sm sm:text-base">
+            Available for opportunities in HR Operations, Workforce / People Analytics, HRIS Administration, and Operations Automation across Egypt and the GCC.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <button onclick="copyEmail()" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-colors">
+            Copy: moelmhaity2@gmail.com
+          </button>
+          <a href="tel:+201210652655" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-sm border border-slate-700 transition-colors">
+            Call: +20 121 065 2655
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div>© 2026 Mohamed El-Mehaity. Engineered with HTML5, Tailwind CSS &amp; Vanilla JavaScript.</div>
+        <div>Confidentiality Notice: All interactive sandboxes use anonymized synthetic datasets.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-lg text-sm font-medium border border-slate-700">
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toastMsg">Email copied to clipboard!</span>
+  </div>
+
+  <!-- MODAL 1: Payroll Intelligence Interactive Sandbox -->
+  <div id="payrollModal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm overflow-y-auto p-3 sm:p-6">
+    <div class="max-w-5xl mx-auto bg-slate-50 rounded-2xl shadow-2xl border border-slate-200 overflow-hidden my-4">
+      <!-- Modal Top Bar -->
+      <div class="bg-white px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-lg bg-navy-900 text-white font-bold text-xs flex items-center justify-center">PI</div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h3 class="font-bold text-slate-900 text-base">Payroll Intelligence — Interactive Sandbox</h3>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-semibold">Server Tie-Out: OK</span>
+              <span class="px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 text-[11px] font-semibold">12/12 Audit Checks Passed</span>
+            </div>
+            <p class="text-xs text-slate-500">Anonymized synthetic dataset demonstrating real-time filtering, Gross/Net isolation &amp; employee ledger lookup</p>
+          </div>
+        </div>
+        <button onclick="closeModal('payrollModal')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">
+          ✕ Close Demo
+        </button>
+      </div>
+
+      <!-- Sandbox Controls -->
+      <div class="p-5 space-y-5">
+        <div class="bg-white p-4 rounded-xl border border-slate-200 grid grid-cols-1 sm:grid-cols-4 gap-3">
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Search Employee</label>
+            <input id="prSearch" type="text" oninput="renderPayrollDemo()" placeholder="Name or ID (e.g. EMP-104)" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-blue-500" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Manpower Vendor</label>
+            <select id="prVendor" onchange="renderPayrollDemo()" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-sm bg-white">
+              <option value="ALL">All Vendors (4)</option>
+              <option value="Alpha Staffing">Alpha Staffing</option>
+              <option value="Prime Workforce">Prime Workforce</option>
+              <option value="Delta Manpower">Delta Manpower</option>
+              <option value="Apex Services">Apex Services</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Department</label>
+            <select id="prDept" onchange="renderPayrollDemo()" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-sm bg-white">
+              <option value="ALL">All Departments</option>
+              <option value="Fulfillment">Fulfillment</option>
+              <option value="Outbound">Outbound</option>
+              <option value="Dark Store">Dark Store</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Employment Status</label>
+            <select id="prStatus" onchange="renderPayrollDemo()" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-sm bg-white">
+              <option value="ALL">All Statuses</option>
+              <option value="Active">Active</option>
+              <option value="Inactive">Inactive (Short-Tenure Rule)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Dynamic KPI Cards -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="bg-white p-4 rounded-xl border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500">Total Gross Cost</div>
+            <div id="kpiGross" class="mt-1 text-xl font-extrabold text-blue-700">EGP 0</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Independent Gross rate table</div>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500">Final Net Payable</div>
+            <div id="kpiNet" class="mt-1 text-xl font-extrabold text-emerald-700">EGP 0</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Net Base + Bonus - Deductions</div>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500">Net-to-Gross Ratio</div>
+            <div id="kpiRatio" class="mt-1 text-xl font-extrabold text-slate-900">0%</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Vendor margin &amp; tax spread</div>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500">Filtered Headcount</div>
+            <div id="kpiCount" class="mt-1 text-xl font-extrabold text-navy-900">0</div>
+            <div id="kpiSubCount" class="text-[11px] text-slate-400 mt-0.5">Active vs Inactive split</div>
+          </div>
+        </div>
+
+        <!-- Employee Ledger Table -->
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+          <div class="px-4 py-3 border-b border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Employee Payroll &amp; Policy Audit Register</span>
+            <span class="text-xs text-slate-500">Includes automatic Short-Tenure (&lt;7 days) deduction logic</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-slate-50 text-slate-500 border-b border-slate-200 text-[11px] uppercase">
+                  <th class="py-2.5 px-4">ID &amp; Name</th>
+                  <th class="py-2.5 px-4">Vendor</th>
+                  <th class="py-2.5 px-4">Dept</th>
+                  <th class="py-2.5 px-4">Days</th>
+                  <th class="py-2.5 px-4">Status</th>
+                  <th class="py-2.5 px-4 text-right">Gross (EGP)</th>
+                  <th class="py-2.5 px-4 text-right">Final Net (EGP)</th>
+                </tr>
+              </thead>
+              <tbody id="prTableBody" class="divide-y divide-slate-100"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Payments Executive Intelligence Sandbox -->
+  <div id="paymentsModal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm overflow-y-auto p-3 sm:p-6">
+    <div class="max-w-5xl mx-auto bg-slate-50 rounded-2xl shadow-2xl border border-slate-200 overflow-hidden my-4">
+      <div class="bg-white px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2">
+            <h3 class="font-bold text-slate-900 text-base">Payments Executive Intelligence Hub — Sandbox</h3>
+            <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-semibold">Live Bi-Directional Sync</span>
+          </div>
+          <p class="text-xs text-slate-500">Simulated AP Treasury &amp; PR Pipeline view across Fulfillment &amp; Logistics categories</p>
+        </div>
+        <button onclick="closeModal('paymentsModal')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">
+          ✕ Close Demo
+        </button>
+      </div>
+
+      <div class="p-5 space-y-5">
+        <div class="bg-white p-4 rounded-xl border border-slate-200 grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Department</label>
+            <select id="apDept" onchange="renderPaymentsDemo()" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-sm bg-white">
+              <option value="ALL">All Departments (100%)</option>
+              <option value="Fulfillment">Fulfillment (81.8%)</option>
+              <option value="Logistics">Logistics (18.2%)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Spend Category</label>
+            <select id="apCat" onchange="renderPaymentsDemo()" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-sm bg-white">
+              <option value="ALL">All Categories</option>
+              <option value="Outsource Manpower">Outsource Manpower</option>
+              <option value="Packaging Material">Packaging Material</option>
+              <option value="Transportation">Transportation</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">PR Lifecycle Status</label>
+            <select id="apStatus" onchange="renderPaymentsDemo()" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-sm bg-white">
+              <option value="ALL">All Statuses</option>
+              <option value="Reconciled">G-Payment Reconciled</option>
+              <option value="Opened">F-Pending PR Releasing</option>
+              <option value="Not Created">A-Pending PO Approval</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="bg-white p-4 rounded-xl border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500">Filtered Net Payable</div>
+            <div id="apNet" class="mt-1 text-xl font-extrabold text-navy-900">EGP 0</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">After 14% VAT, WHT &amp; CNs</div>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500">Reconciled Rate</div>
+            <div id="apRecRate" class="mt-1 text-xl font-extrabold text-emerald-700">0%</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Settled vs. Pipeline</div>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500">Credit Notes Recovered</div>
+            <div id="apCN" class="mt-1 text-xl font-extrabold text-amber-600">EGP 0</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Audit deductions enforced</div>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500">Overdue Invoices</div>
+            <div class="mt-1 text-xl font-extrabold text-emerald-600">0</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">100% Due-Date Compliance</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+          <div class="px-4 py-3 border-b border-slate-100 text-xs font-bold uppercase tracking-wider text-slate-700">
+            Anonymized Transaction &amp; PR Pipeline Ledger
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-slate-50 text-slate-500 border-b border-slate-200 text-[11px] uppercase">
+                  <th class="py-2.5 px-4">Voucher / PO</th>
+                  <th class="py-2.5 px-4">Supplier</th>
+                  <th class="py-2.5 px-4">Dept &amp; Category</th>
+                  <th class="py-2.5 px-4">PR Status</th>
+                  <th class="py-2.5 px-4 text-right">Credit Note</th>
+                  <th class="py-2.5 px-4 text-right">Net Payable (EGP)</th>
+                </tr>
+              </thead>
+              <tbody id="apTableBody" class="divide-y divide-slate-100"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: Automation Benchmark Modal -->
+  <div id="automationModal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm overflow-y-auto p-3 sm:p-6">
+    <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden my-8">
+      <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between">
+        <h3 class="font-bold text-slate-900 text-base">Multi-Vendor Payroll Splitting Pipeline — Technical Benchmark</h3>
+        <button onclick="closeModal('automationModal')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">
+          ✕ Close
+        </button>
+      </div>
+      <div class="p-6 space-y-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-5 rounded-xl bg-rose-50 border border-rose-200">
+            <div class="text-xs font-bold uppercase text-rose-700">Legacy Manual Workflow</div>
+            <div class="mt-2 text-2xl font-extrabold text-rose-900">16+ Working Hours (2+ Days)</div>
+            <ul class="mt-3 space-y-1.5 text-xs text-rose-800 list-disc pl-4">
+              <li>Manual filtering of 2,000+ rows across 16 manpower vendors</li>
+              <li>Creating 16 separate workbooks &amp; rebuilding summary formulas</li>
+              <li>High risk of broken cell references &amp; inconsistent formatting</li>
+            </ul>
+          </div>
+          <div class="p-5 rounded-xl bg-emerald-50 border border-emerald-200">
+            <div class="text-xs font-bold uppercase text-emerald-700">Apps Script Automated Engine</div>
+            <div class="mt-2 text-2xl font-extrabold text-emerald-900">&lt; 4 Minutes (~99% Faster)</div>
+            <ul class="mt-3 space-y-1.5 text-xs text-emerald-800 list-disc pl-4">
+              <li>Reads consolidated payroll master &amp; rate cards automatically</li>
+              <li>Generates 16 isolated, standardized vendor sheets in one run</li>
+              <li>Injects dynamic audit totals, styling &amp; validation checks</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bg-slate-900 text-slate-200 p-4 rounded-xl text-xs font-mono overflow-x-auto leading-relaxed">
+          <div class="text-slate-400 mb-1">// Core Pipeline Architecture (Google Apps Script)</div>
+          1. Ingest Master Attendance &amp; Rate Matrix -&gt; Validate Employee IDs &amp; Job Aliases<br/>
+          2. Group records dynamically by Manpower Entity (16 Vendors)<br/>
+          3. Apply Short-Tenure Rules, Incentives &amp; Jira SLP Deductions per vendor<br/>
+          4. Batch-generate formatted vendor workbooks with locked summary formulas
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Anonymized Synthetic Dataset for Payroll Demo
+    const payrollSampleData = [
+      { id: 'EMP-101', name: 'Ahmed Hassan', vendor: 'Alpha Staffing', dept: 'Fulfillment', days: 26, status: 'Active', gross: 9450, net: 5120 },
+      { id: 'EMP-102', name: 'Mahmoud Adel', vendor: 'Prime Workforce', dept: 'Outbound', days: 24, status: 'Active', gross: 8820, net: 4780 },
+      { id: 'EMP-103', name: 'Kareem Nabil', vendor: 'Delta Manpower', dept: 'Dark Store', days: 5, status: 'Inactive', gross: 1120, net: 610 },
+      { id: 'EMP-104', name: 'Mostafa Tarek', vendor: 'Alpha Staffing', dept: 'Fulfillment', days: 27, status: 'Active', gross: 10200, net: 5540 },
+      { id: 'EMP-105', name: 'Omar Farouk', vendor: 'Apex Services', dept: 'Outbound', days: 2, status: 'Inactive', gross: 0, net: 0 },
+      { id: 'EMP-106', name: 'Youssef Samir', vendor: 'Prime Workforce', dept: 'Fulfillment', days: 25, status: 'Active', gross: 9100, net: 4950 },
+      { id: 'EMP-107', name: 'Tamer Said', vendor: 'Delta Manpower', dept: 'Dark Store', days: 22, status: 'Active', gross: 8150, net: 4410 },
+      { id: 'EMP-108', name: 'Islam Gamal', vendor: 'Apex Services', dept: 'Fulfillment', days: 19, status: 'Active', gross: 7200, net: 3890 }
+    ];
+
+    // Anonymized Synthetic Dataset for Payments Demo
+    const paymentsSampleData = [
+      { po: 'PO-90412', supplier: 'Alpha Staffing', dept: 'Fulfillment', cat: 'Outsource Manpower', status: 'Reconciled', cn: 45000, net: 4680000 },
+      { po: 'PO-90488', supplier: 'Prime Packaging', dept: 'Logistics', cat: 'Packaging Material', status: 'Reconciled', cn: 32000, net: 3150000 },
+      { po: 'PO-90519', supplier: 'Swift Transit', dept: 'Fulfillment', cat: 'Transportation', status: 'Opened', cn: 18500, net: 1920000 },
+      { po: 'PO-90564', supplier: 'Delta Manpower', dept: 'Fulfillment', cat: 'Outsource Manpower', status: 'Reconciled', cn: 27000, net: 3410000 },
+      { po: 'PO-90602', supplier: 'BoxLine Egypt', dept: 'Logistics', cat: 'Packaging Material', status: 'Not Created', cn: 0, net: 840000 },
+      { po: 'PO-90645', supplier: 'Apex Services', dept: 'Fulfillment', cat: 'Outsource Manpower', status: 'Opened', cn: 14200, net: 2190000 }
+    ];
+
+    function formatEGP(num) {
+      return 'EGP ' + num.toLocaleString('en-US');
+    }
+
+    function renderPayrollDemo() {
+      const q = document.getElementById('prSearch').value.toLowerCase().trim();
+      const vendor = document.getElementById('prVendor').value;
+      const dept = document.getElementById('prDept').value;
+      const status = document.getElementById('prStatus').value;
+
+      const filtered = payrollSampleData.filter(r => {
+        const matchQ = !q || r.name.toLowerCase().includes(q) || r.id.toLowerCase().includes(q);
+        const matchV = vendor === 'ALL' || r.vendor === vendor;
+        const matchD = dept === 'ALL' || r.dept === dept;
+        const matchS = status === 'ALL' || r.status === status;
+        return matchQ && matchV && matchD && matchS;
+      });
+
+      const totalGross = filtered.reduce((s, r) => s + r.gross, 0);
+      const totalNet = filtered.reduce((s, r) => s + r.net, 0);
+      const ratio = totalGross > 0 ? ((totalNet / totalGross) * 100).toFixed(1) : '0.0';
+      const activeCnt = filtered.filter(r => r.status === 'Active').length;
+      const inactiveCnt = filtered.length - activeCnt;
+
+      document.getElementById('kpiGross').textContent = formatEGP(totalGross);
+      document.getElementById('kpiNet').textContent = formatEGP(totalNet);
+      document.getElementById('kpiRatio').textContent = ratio + '%';
+      document.getElementById('kpiCount').textContent = filtered.length;
+      document.getElementById('kpiSubCount').textContent = `${activeCnt} Active / ${inactiveCnt} Inactive`;
+
+      const tbody = document.getElementById('prTableBody');
+      tbody.innerHTML = filtered.map(r => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 px-4 font-medium text-slate-900">${r.name} <span class="text-slate-400 text-xs">(${r.id})</span></td>
+          <td class="py-2.5 px-4 text-slate-600">${r.vendor}</td>
+          <td class="py-2.5 px-4 text-slate-600">${r.dept}</td>
+          <td class="py-2.5 px-4 text-slate-700 font-medium">${r.days}d</td>
+          <td class="py-2.5 px-4">
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold ${r.status === 'Active' ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700'}">
+              ${r.status}
+            </span>
+          </td>
+          <td class="py-2.5 px-4 text-right font-semibold text-slate-800">${r.gross.toLocaleString()}</td>
+          <td class="py-2.5 px-4 text-right font-bold text-emerald-700">${r.net.toLocaleString()}</td>
+        </tr>
+      `).join('') || `<tr><td colspan="7" class="py-6 text-center text-slate-400">No matching employee records in sample dataset.</td></tr>`;
+    }
+
+    function renderPaymentsDemo() {
+      const dept = document.getElementById('apDept').value;
+      const cat = document.getElementById('apCat').value;
+      const status = document.getElementById('apStatus').value;
+
+      const filtered = paymentsSampleData.filter(r => {
+        return (dept === 'ALL' || r.dept === dept) &&
+               (cat === 'ALL' || r.cat === cat) &&
+               (status === 'ALL' || r.status === status);
+      });
+
+      const totalNet = filtered.reduce((s, r) => s + r.net, 0);
+      const totalCN = filtered.reduce((s, r) => s + r.cn, 0);
+      const recCount = filtered.filter(r => r.status === 'Reconciled').length;
+      const recRate = filtered.length > 0 ? ((recCount / filtered.length) * 100).toFixed(1) : '0.0';
+
+      document.getElementById('apNet').textContent = formatEGP(totalNet);
+      document.getElementById('apRecRate').textContent = recRate + '%';
+      document.getElementById('apCN').textContent = formatEGP(totalCN);
+
+      const tbody = document.getElementById('apTableBody');
+      tbody.innerHTML = filtered.map(r => {
+        const badge = r.status === 'Reconciled'
+          ? 'bg-emerald-50 text-emerald-700'
+          : (r.status === 'Opened' ? 'bg-blue-50 text-blue-700' : 'bg-amber-50 text-amber-700');
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="py-2.5 px-4 font-semibold text-navy-900">${r.po}</td>
+            <td class="py-2.5 px-4 font-medium text-slate-800">${r.supplier}</td>
+            <td class="py-2.5 px-4 text-slate-600">${r.dept} • ${r.cat}</td>
+            <td class="py-2.5 px-4"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold ${badge}">${r.status}</span></td>
+            <td class="py-2.5 px-4 text-right text-amber-700 font-medium">${r.cn.toLocaleString()}</td>
+            <td class="py-2.5 px-4 text-right font-bold text-slate-900">${r.net.toLocaleString()}</td>
+          </tr>
+        `;
+      }).join('') || `<tr><td colspan="6" class="py-6 text-center text-slate-400">No invoices match selected filters.</td></tr>`;
+    }
+
+    function openModal(id) {
+      document.getElementById(id).classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      if (id === 'payrollModal') renderPayrollDemo();
+      if (id === 'paymentsModal') renderPaymentsDemo();
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function copyEmail() {
+      const email = 'moelmhaity2@gmail.com';
+      const el = document.createElement('textarea');
+      el.value = email;
+      document.body.appendChild(el);
+      el.select();
+      document.execCommand('copy');
+      document.body.removeChild(el);
+
+      const toast = document.getElementById('toast');
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+
+    // Close modals on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        ['payrollModal', 'paymentsModal', 'automationModal'].forEach(closeModal);
+      }
+    });
+  </script>
+</body>
+</html>
